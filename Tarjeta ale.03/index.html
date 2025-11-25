@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarjetas De Presentación</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+   <body>
+    
+    <!-- 0. Header (Encabezado) -->
+    <header>
+        Mi Sitio Web
+    </header>
+
+    <div class="app-layout">
+
+        <!-- 1. Menú (Sidebar) -->
+        <div class="dashboard-card sidebar h-full md:sticky md:top-4">
+            <h2 class="text-2xl font-bold text-gray-800 border-b pb-3 mb-3">Menú</h2>
+            <nav>
+                <ul class="space-y-2">
+                    <li><a href="#" class="block p-2 rounded-lg bg-blue-100 text-blue-700 font-semibold transition duration-300">Inicio</a></li>
+                    <li><a href="#" class="block p-2 rounded-lg text-gray-600 hover:bg-gray-100 transition duration-300">Tarjetas</a></li>
+                    <li><a href="#" class="block p-2 rounded-lg text-gray-600 hover:bg-gray-100 transition duration-300">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <!-- 2. Contenido Principal (Cards) -->
+        <div class="dashboard-card main-content">
+
+            <div class="section-header border-b-2 border-gray-100 pb-3">
+                <h1 class="text-3xl font-extrabold text-gray-900">Miguel - Tarjetas de Presentación</h1>
+            </div>
+
+            <div class="cards-row">
+                
+                <!-- Tarjeta 1: Personal -->
+                <div class="inner-card">
+                    <img src="Fotos/img4.jpeg" 
+                        onerror="this.src='https://placehold.co/400x400/00bfff/ffffff?text=Tarjeta+Personal'" 
+                        alt="Imagen de mi presentación" 
+                        class="card-image">
+                    <div class="p-4 flex flex-col flex-grow">
+                        <h2 class="text-xl font-bold text-gray-900 mb-2">Mi Tarjeta Personal</h2>
+                        <p class="text-sm text-gray-600 mb-4 flex-grow">
+                            INFORMACION: Esta tarjeta tiene como objetivo principal describirme un poco para este trabajo.
+                        </p>
+                        <a href="details_page.html" class="inline-block w-full py-2 bg-cyan-500 text-white rounded-lg font-semibold hover:bg-cyan-600 transition duration-300">Más información</a>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2: Habilidades -->
+                <div class="inner-card">
+                    <img src="Fotos/img3.jpeg" 
+                        onerror="this.src='https://placehold.co/400x400/00bfff/ffffff?text=Habilidades'" 
+                        alt="Imagen de Habilidades" 
+                        class="card-image">
+                    <div class="p-4 flex flex-col flex-grow">
+                        <h2 class="text-xl font-bold text-gray-900 mb-2">Habilidades</h2>
+                        <p class="text-sm text-gray-600 mb-4 flex-grow">
+                            Habilidades técnicas en dibujo arquitectónico y diseño.
+                        </p>
+                        <a href="#" class="inline-block w-full py-2 bg-cyan-500 text-white rounded-lg font-semibold hover:bg-cyan-600 transition duration-300">Detalles</a>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 3: Trayectoria -->
+                <div class="inner-card">
+                    <img src="Fotos/img2.jpeg" 
+                        onerror="this.src='https://placehold.co/400x400/00bfff/ffffff?text=Trayectoria'" 
+                        alt="Imagen de Trayectoria" 
+                        class="card-image">
+                    <div class="p-4 flex flex-col flex-grow">
+                        <h2 class="text-xl font-bold text-gray-900 mb-2">Trayectoria y Metas</h2>
+                        <p class="text-sm text-gray-600 mb-4 flex-grow">
+                            Actualmente soy aprendiz de la modalidad ADSO ANÁLISIS Y DESARROLLO DE SOFTWARE en el SENA.
+                        </p>
+                        <a href="#" class="inline-block w-full py-2 bg-cyan-500 text-white rounded-lg font-semibold hover:bg-cyan-600 transition duration-300">Detalles</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    
+    <!-- 3. Footer (Pie de Página simple, estilo Mi Sitio Web) -->
+    <footer>
+        &copy; 2025 Miguel. Todos los derechos reservados.
+    </footer>
+</body>
+</html>

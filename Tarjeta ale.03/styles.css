@@ -1,0 +1,91 @@
+/*1. ESTILOS GENERALES Y LAYOUT PRINCIPAL*/
+body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .app-layout {
+            display: flex;
+            flex-grow: 1; 
+            max-width: 1400px;
+            width: 100%;
+            margin: 20px auto;
+            gap: 20px;
+            padding: 0 20px;
+        }
+        .dashboard-card {
+            background-color: #ffffff;
+            border-radius: 1rem;
+            padding: 1.5rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            border: 1px solid #ffffff;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+        .sidebar {
+            flex: 0 0 250px;
+        }
+        .main-content {
+            flex: 1;
+            min-width: 0;
+        }
+        .cards-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            align-items: stretch;
+        }
+        .inner-card {
+            background-color: #f0f4f8;
+            border-radius: 0.75rem;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .inner-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .card-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            filter: brightness(0.95);
+        }
+        
+        /* Estilos específicos para Footer (Inspirado en image_38613e.jpg) */
+        footer {
+            background-color: #1f2937; /* Gris oscuro/Negro */
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            margin-top: auto; /* Empuja el footer hacia abajo */
+        }
+
+        /* Estilos para el Header */
+        header {
+            background-color: #1f2937; /* Gris oscuro/Negro */
+            color: white;
+            padding: 1.5rem 0;
+            text-align: center;
+            font-size: 2rem;
+            font-weight: 700;
+        }
+        
+        @media (max-width: 768px) {
+            .app-layout {
+                flex-direction: column;
+                padding: 10px;
+                gap: 10px;
+                margin: 10px auto;
+            }
+            .sidebar {
+                flex: none;
+            }
+        }
